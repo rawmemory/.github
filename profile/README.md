@@ -9,7 +9,7 @@
 ### Quick Install (macOS 14+ Apple Silicon)
 
 ```bash
-curl -fsSL https://github.com/rawmemory/context-instrumentality-project/releases/download/v0.5.0-beta.1/install-beta.sh | bash
+curl -fsSL https://rawmemory.app/install | bash
 ```
 
 Installs the isolated Python 3.12 engine, `Raw Memory.app`, `Read for Agent` MV3 extension, companion clipboard archiver, local voice skill, and privacy-scrubbed `rawmemory-diagnostics` in ~2 minutes — zero cloud upload, zero built-in LLM API keys.
