@@ -30,7 +30,10 @@
 **Option 1 · Ask your AI Agent (Recommended)** — paste into Claude Code, Cursor, Codex, Antigravity, or OpenCode:
 
 ```text
-Install and initialize Raw Memory by following https://rawmemory.app/agent-install.md (fallback: curl -fsSL https://rawmemory.app/install | bash). Run a safe initial sync, connect the lightweight 47-token CLI skill (or Lite MCP), and ask me 2–3 quick questions to build my first local memories.
+Install and initialize Raw Memory by following https://rawmemory.app/agent-install.md
+(fallback: curl -fsSL https://rawmemory.app/install | bash). Run a safe initial sync,
+connect the lightweight 47-token CLI skill (or Lite MCP), and ask me 2–3 quick
+questions to build my first local memories.
 ```
 
 **Option 2 · 1-Line Terminal (macOS 14+ Apple Silicon)**
@@ -57,11 +60,11 @@ Installs the local Python engine, `Raw Memory.app`, `Read for Agent` browser ext
 
 100% local CPU retrieval · `$0` cloud ingestion · official `openai/gpt-4o` judge:
 
-| Benchmark | Raw Memory (Local CPU) | Published Baselines | Efficiency |
+| Benchmark | Raw Memory (Local CPU) | Published Baselines | Delta / p50 |
 | :--- | :--- | :--- | ---: |
-| **[LongMemEval-S E2E](https://rawmemory.app/benchmarks)** (500 QA) | **89.6%** (`448/500`) · abstention `100%`, updates `95.8%` | Supermemory v4 `81.6%` · Zep `71.2%` · Full-Context GPT-4o `~60.6–64.0%` | **`-92.3%` tok** |
-| **[LoCoMo Curated E2E](https://rawmemory.app/benchmarks)** (4-Cat) | **76.9%** (`gemini-2.5-flash`) · All-5 **80.6%** | Zep `75.1%` · Full-Context GPT-4o `72.9%` · Mem0g `68.4%` · Mem0 `66.9%` | **`-94.7%` tok** |
-| **Pure SQLite FTS5 Hybrid BM25+RRF** | LongMemEval-S Sess R@5 **96.6%** · Stale Leakage **0.0%** | Zero GPU · Zero cloud vector DB · Zero embedding APIs | **`1.93 ms` p50** |
+| **[LongMemEval-S E2E](https://rawmemory.app/benchmarks)** (500 QA) | **89.6%** (`448/500`) · abstention `100%`, updates `95.8%` | Supermemory v4 `81.6%` · Zep `71.2%` · Full-Context GPT-4o `~60.6–64.0%` | **`-92.3%`** |
+| **[LoCoMo Curated E2E](https://rawmemory.app/benchmarks)** (4-Cat) | **76.9%** (`gemini-2.5-flash`) · All-5 **80.6%** | Zep `75.1%` · Full-Context GPT-4o `72.9%` · Mem0g `68.4%` · Mem0 `66.9%` | **`-94.7%`** |
+| **Pure SQLite FTS5 Hybrid BM25+RRF** | LongMemEval-S Sess R@5 **96.6%** · Stale Leakage **0.0%** | Zero GPU · Zero cloud vector DB · Zero embedding APIs | **`1.93ms`** |
 
 > Full per-category breakdown, reproduction commands, and honest limitation disclosure (including LoCoMo multi-hop at `48.0%`): **[rawmemory.app/benchmarks](https://rawmemory.app/benchmarks)** · Contact: `hi@rawmemory.app`
 
