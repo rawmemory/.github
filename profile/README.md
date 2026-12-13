@@ -8,18 +8,17 @@
 
 <p align="center">
   <strong>Give your AI your real context — 100% local-first, evidence-gated, MIT open-source.</strong><br />
-  Keep your voice memos, clipboard, browser reads, and multi-agent sessions as plain files on your own drive.
+  Keep your voice memos, Mac clipboard, browser reads, and multi-agent sessions as plain files on your own drive.
 </p>
 
 <p align="center">
   <a href="https://rawmemory.app">Website</a> ·
   <a href="https://rawmemory.app/zh/">简体中文</a> ·
-  <a href="https://github.com/rawmemory/context-instrumentality-project/blob/main/README.zh-CN.md">中文 README</a> ·
+  <a href="https://github.com/rawmemory/raw-memory/blob/main/README.zh-CN.md">中文 README</a> ·
+  <a href="https://github.com/rawmemory/raw-memory/releases">macOS App (.dmg)</a> ·
   <a href="https://rawmemory.app/mcp">CLI &amp; MCP</a> ·
   <a href="https://rawmemory.app/benchmarks">Benchmarks</a> ·
-  <a href="https://rawmemory.app/compare/">Compare</a> ·
-  <a href="https://rawmemory.app/research/">Research</a> ·
-  <a href="https://rawmemory.app/beta">Beta</a> ·
+  <a href="https://github.com/rawmemory/awesome-personal-context">Awesome Catalog</a> ·
   <a href="https://x.com/BENZEMA_zzzzzz">X</a>
 </p>
 
@@ -42,17 +41,22 @@ questions to build my first local memories.
 curl -fsSL https://rawmemory.app/install | bash
 ```
 
-Installs the local Python engine, `Raw Memory.app`, `Read for Agent` browser extension, clipboard archiver, and local voice skill in ~2 minutes — zero cloud upload, zero built-in LLM API keys. ([Inspect runbook](https://rawmemory.app/agent-install.md) · [Beta guide & downloads](https://rawmemory.app/beta))
+Installs the local Python engine, **`Raw Memory.app`**, **`Read for Agent`** browser extension, **`Clip for Agent`** clipboard archiver, and local voice skill in ~2 minutes — zero cloud upload, zero built-in LLM API keys. ([Inspect runbook](https://rawmemory.app/agent-install.md) · [Beta guide &amp; downloads](https://rawmemory.app/beta))
 
 ---
 
-### Repositories & Companion App
+### Official Repositories &amp; Product Family
 
-| Project | License | What it does |
-| :--- | :---: | :--- |
-| **[context-instrumentality-project](https://github.com/rawmemory/context-instrumentality-project)** | MIT | Flagship local-first personal memory engine: `L0–L4` SQLite + Markdown Wiki Vault, `~47-token` CLI & Lite/Compact MCP, Touch ID AES-256-GCM Blind-Fill Vault, `Raw Memory.app`, `Read for Agent`, benchmarks & `.rmplugin` SDK. |
-| **[record-for-agent-skill](https://github.com/rawmemory/record-for-agent-skill)** | MIT | Zero-API local transcription (`SenseVoice-Small`) and speaker diarization (`3D-Speaker` ONNX) Agent Skill for voice notes. |
-| **[Record for Agent (iOS & Watch)](https://apps.apple.com/us/app/record-for-agent/id6831018336)** | Free | Hands-free Apple Watch & iPhone voice recorder syncing 94% smaller `.m4a` audio to your own iCloud Drive, Google Drive, or WebDAV ([Guide](https://rawmemory.app/guides/apple-watch-ai-voice-recorder)). |
+| Project | Role | License | What it does |
+| :--- | :---: | :---: | :--- |
+| **[rawmemory/raw-memory](https://github.com/rawmemory/raw-memory)** | Core + Desktop App | MIT | Flagship local-first personal memory engine (`L0–L4` SQLite FTS5 + Markdown Wiki Vault, `~47-token` CLI &amp; 7-Tool MCP, Touch ID Blind-Fill Vault), native **`Raw Memory.app`** (`native/RawMemoryApp`), **`Read for Agent`** MV3 extension, benchmarks &amp; `.rmplugin` SDK. |
+| **[rawmemory/awesome-personal-context](https://github.com/rawmemory/awesome-personal-context)** | Open Research | CC0-1.0 | Strictly curated, human-reviewed catalog of 73+ pure Personal Context systems across the 4-stage closed loop (`Collect → Distill → Consume → Update`), with empirical consumption evidence, failure modes &amp; machine-readable JSON. |
+| **[rawmemory/record-for-agent-skill](https://github.com/rawmemory/record-for-agent-skill)** | Official Skill | MIT | Zero-API offline transcription (`SenseVoice-Small`) and dual-factor speaker diarization (`3D-Speaker` ONNX + LLM context) Agent Skill for voice notes. |
+| **[Record for Agent (iOS &amp; Watch)](https://apps.apple.com/us/app/record-for-agent/id6831018336)** | Companion App | Free | Hands-free Apple Watch &amp; iPhone voice recorder syncing compact `.m4a` audio to your own iCloud Drive, Google Drive, or WebDAV ([Guide](https://rawmemory.app/guides/apple-watch-ai-voice-recorder)). |
+| **Clip for Agent (macOS)** | Companion App | Packaged | Lossless macOS clipboard archiver with PNG compaction &amp; Chromium source-URL anchors — bundled in [Raw Memory Releases](https://github.com/rawmemory/raw-memory/releases). |
+
+> **Independent Community Connector Ecosystem** *(physically isolated to keep Raw Memory core 100% neutral)*:
+> Browse community-maintained `.rmplugin` data connectors in [BENZEMA216/rawmemory-connectors](https://github.com/BENZEMA216/rawmemory-connectors) or subscribe via [BENZEMA216/rawmemory-connectors-registry](https://github.com/BENZEMA216/rawmemory-connectors-registry).
 
 ---
 

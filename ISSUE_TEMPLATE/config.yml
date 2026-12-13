@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Raw Memory Documentation & Guides
+    url: https://rawmemory.app
+    about: Setup runbooks, benchmarks, and architecture overview.
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/rawmemory/.github/blob/main/SECURITY.md
+    about: Please report security or privacy issues privately rather than opening a public issue.
