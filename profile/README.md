@@ -1,14 +1,18 @@
 <p align="center">
   <a href="https://rawmemory.app">
-    <img src="https://raw.githubusercontent.com/rawmemory/.github/main/profile/banner.png" alt="Raw Memory — One open local memory for every AI agent" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rawmemory/.github/main/profile/banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rawmemory/.github/main/profile/banner-light.png" />
+      <img src="https://raw.githubusercontent.com/rawmemory/.github/main/profile/banner.png" alt="Raw Memory — Your full context lives outside chat." width="100%" />
+    </picture>
   </a>
 </p>
 
 <h1 align="center">Raw Memory</h1>
 
 <p align="center">
-  <strong>Give your AI your real context — 100% local-first, evidence-gated, MIT open-source.</strong><br />
-  Keep your voice memos, Mac clipboard, browser reads, and multi-agent sessions as plain files on your own drive.
+  <strong>Your full context lives outside chat.</strong><br />
+  Capture Watch voice, Mac clipboard, browser reads, focus, plugins &amp; 11 AI tools into local SQLite and Markdown — remembered by every agent.
 </p>
 
 <p align="center">
@@ -42,6 +46,16 @@ curl -fsSL https://rawmemory.app/install | bash
 ```
 
 Installs the local Python engine, **`Raw Memory.app`**, **`Read for Agent`** browser extension, **`Clip for Agent`** clipboard archiver, and local voice skill in ~2 minutes — zero cloud upload, zero built-in LLM API keys. ([Inspect runbook](https://rawmemory.app/agent-install.md) · [Beta guide &amp; downloads](https://rawmemory.app/beta))
+
+---
+
+### Raw Memory.app — Local Context Workbench
+
+<p align="center">
+  <a href="https://rawmemory.app/#workbench">
+    <img src="https://raw.githubusercontent.com/rawmemory/.github/main/profile/workbench-preview.png" alt="Raw Memory.app — Local Context Workbench across Watch Voice, Mac Clipboard, Browser Read, Focus, Plugins &amp; 9+2 AI Chats" width="100%" />
+  </a>
+</p>
 
 ---
 
